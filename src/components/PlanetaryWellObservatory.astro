@@ -84,8 +84,8 @@ const initialVisible = compact ? 9 : 24;
 
 <section id="planetary-well" class="max-w-7xl mx-auto space-y-6 scroll-mt-24">
   <!-- Header + Live Commons Proof Bar -->
-  <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
-    <div class="max-w-4xl">
+  <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 min-w-0">
+    <div class="max-w-4xl min-w-0">
       <p class="section-label-cyan mb-2">
         Planetary Digital Well &middot; Shot #4 Downward-Compilation Explorer &amp; Scholar Codifier
       </p>
@@ -100,7 +100,7 @@ const initialVisible = compact ? 9 : 24;
       </p>
     </div>
 
-    <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+    <div class="flex flex-wrap items-center gap-2.5 min-w-0 lg:justify-end lg:max-w-md">
       <button
         type="button"
         id="pwell-live-sync-btn"
@@ -340,15 +340,15 @@ const initialVisible = compact ? 9 : 24;
         </p>
       </div>
 
-      <form id="pwell-codify-form" class="space-y-2.5">
-        <div class="flex gap-2">
+      <form id="pwell-codify-form" class="space-y-2.5 min-w-0">
+        <div class="flex gap-2 min-w-0">
           <input
             id="pwell-codify-purl"
             type="text"
             value="pkg:cargo/ripgrep"
             placeholder="e.g. pkg:cargo/ripgrep, pkg:pypi/z3-solver, pkg:github/YosysHQ/yosys…"
             aria-label="Package URL or artifact name to codify"
-            class="flex-1 font-mono text-xs px-3 py-2 rounded-lg border border-brand-border bg-brand-navy text-brand-white"
+            class="flex-1 min-w-0 font-mono text-xs px-3 py-2 rounded-lg border border-brand-border bg-brand-navy text-brand-white"
           />
           <button
             type="submit"

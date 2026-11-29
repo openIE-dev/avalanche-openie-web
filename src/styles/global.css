@@ -144,8 +144,8 @@ html[data-theme="light"] .reg-pill-group {
 }
 
 /* ═══ BASE ═══ */
-html { scroll-behavior: smooth; }
-body { font-family: var(--font-body); color: var(--color-brand-slate); background-color: var(--color-brand-dark); transition: background-color 0.3s, color 0.3s; }
+html { scroll-behavior: smooth; max-width: 100%; overflow-x: clip; }
+body { font-family: var(--font-body); color: var(--color-brand-slate); background-color: var(--color-brand-dark); transition: background-color 0.3s, color 0.3s; max-width: 100%; overflow-x: clip; }
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 700; line-height: 1.18; color: var(--color-brand-white); }
 ::selection { background-color: var(--color-brand-cyan); color: #0A0A0F; }
 :focus-visible { outline: 2px solid var(--color-brand-cyan); outline-offset: 2px; }
@@ -301,4 +301,73 @@ html[data-theme="light"] .code-chip { background: rgba(13,148,136,0.07); border-
   .pulse, .float, .anim-flow { animation: none !important; stroke-dashoffset: 0 !important; }
   [data-reveal] { opacity: 1; transform: none; }
   #particle-canvas { display: none; }
+}
+
+/* ═══ MULTI-DEVICE & SPATIAL HEADSET ERGONOMICS ═══ */
+@media (max-width: 1024px), (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: max(16px, 1rem) !important;
+  }
+}
+
+@media (pointer: coarse) {
+  .reg-pill-btn {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .nav-glass,
+  .gw-depth-pill,
+  .glass-card,
+  .eq-block {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background-color: #0a0f1c !important;
+  }
+  html[data-theme="light"] .nav-glass,
+  html[data-theme="light"] .gw-depth-pill,
+  html[data-theme="light"] .glass-card,
+  html[data-theme="light"] .eq-block {
+    background-color: #f8fafc !important;
+  }
+}
+
+/* Fluid Hero scaling on Spatial Headsets (1280x720) & Compact Laptops (1366x768) */
+@media (max-height: 820px) {
+  #hero {
+    min-height: auto !important;
+    margin-top: 0 !important;
+    padding-top: clamp(0.75rem, 2.2svh, 1.5rem) !important;
+    padding-bottom: clamp(1.25rem, 3.5svh, 2.25rem) !important;
+  }
+  #hero .av-hero-emblem {
+    margin-bottom: 0.65rem !important;
+  }
+  #hero .av-hero-emblem svg {
+    height: 42px !important;
+    width: auto !important;
+  }
+  #hero .av-hero-eyebrow {
+    margin-bottom: 0.75rem !important;
+  }
+  #hero h1 {
+    font-size: clamp(2rem, 4.4svh + 0.75rem, 3.2rem) !important;
+    line-height: 1.05 !important;
+    margin-bottom: 0.75rem !important;
+  }
+  #hero .av-hero-sub {
+    font-size: clamp(0.95rem, 1.85svh, 1.1rem) !important;
+    line-height: 1.52 !important;
+    margin-bottom: 1.15rem !important;
+  }
+  #hero .av-hero-cta {
+    min-height: 42px !important;
+    padding-top: 0.65rem !important;
+    padding-bottom: 0.65rem !important;
+  }
 }

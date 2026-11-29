@@ -13,11 +13,11 @@
   </span>
 
   <div
-    class="gw-depth-pill pointer-events-auto inline-flex flex-wrap items-center justify-center gap-1 px-1.5 py-1 rounded-full border backdrop-blur-xl max-w-full"
+    class="gw-depth-pill pointer-events-auto inline-flex flex-nowrap overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden items-center justify-center gap-1 px-1.5 py-1 rounded-full border backdrop-blur-xl max-w-[calc(100vw-1.25rem)]"
     role="group"
     aria-label="Choose how much technical detail to show"
   >
-    <span class="hidden sm:inline-block font-mono text-[9.5px] tracking-[0.16em] uppercase text-brand-gray pl-2.5 pr-1 select-none">
+    <span class="hidden sm:inline-block font-mono text-[9.5px] tracking-[0.16em] uppercase text-brand-gray pl-2.5 pr-1 select-none shrink-0">
       Depth
     </span>
     <button
@@ -25,7 +25,7 @@
       data-gw-set-depth="plain"
       aria-pressed="true"
       title="Default: Everyday words, paved-road / ice-track analogy & plain summary"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
+      class="gw-depth-btn inline-flex items-center justify-center min-h-[32px] shrink-0 font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
     >
       1 &middot; Plain
     </button>
@@ -34,7 +34,7 @@
       data-gw-set-depth="visual"
       aria-pressed="false"
       title="Reveal Planetary Digital Well (1,315 recipes), 145 Research TV films & 17 Radio broadcasts"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
+      class="gw-depth-btn inline-flex items-center justify-center min-h-[32px] shrink-0 font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
     >
       2 &middot; Visual
     </button>
@@ -43,7 +43,7 @@
       data-gw-set-depth="builder"
       aria-pressed="false"
       title="Reveal 7 Apache-2.0 replication kits, 29 [G0–G12] source sheets & hardware joule receipts"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
+      class="gw-depth-btn inline-flex items-center justify-center min-h-[32px] shrink-0 font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
     >
       3 &middot; Builder
     </button>
@@ -52,7 +52,7 @@
       data-gw-set-depth="formal"
       aria-pressed="false"
       title="Last Resort: Expand operator equations, 10-paradigm DES-10 benchmarks & 18 falsifiable forecast tables"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
+      class="gw-depth-btn inline-flex items-center justify-center min-h-[32px] shrink-0 font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all text-center leading-tight whitespace-nowrap"
     >
       4 &middot; Full Spec
     </button>
@@ -294,9 +294,29 @@
     box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.12);
   }
   @media (pointer: coarse) {
-    .gw-depth-nav button {
-      min-height: 32px;
+    .gw-depth-nav button,
+    [data-gw-set-depth] {
+      min-height: 38px;
       min-width: 0;
+    }
+  }
+  @media (max-width: 400px) {
+    .gw-depth-pill {
+      gap: 2px;
+      padding-left: 4px;
+      padding-right: 4px;
+    }
+    .gw-depth-btn {
+      font-size: 9.5px;
+      padding-left: 0.42rem;
+      padding-right: 0.42rem;
+      letter-spacing: -0.01em;
+    }
+  }
+  @media (max-height: 520px) {
+    #gw-depth-bar {
+      position: relative !important;
+      top: 0 !important;
     }
   }
   .gw-depth-btn {
