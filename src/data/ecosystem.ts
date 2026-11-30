@@ -21,8 +21,8 @@ export const LEARNING_MODALITIES: OpenLearningModality[] = [
       'Read the complete methods, pre-registration SHA-256 hashes, explicit scope limits, and negative/withheld findings across The Communication Tool Avalanche, Downward LUT6 Compilation, Deterministic Null, and Metered Commit Gates.',
     highlights: [
       '90 DOI/PMID/arXiv verified primary references in Communication Avalanche',
-      '132 Six-Kernel Lean 4.36.0 theorems (36 lut-adapt + 20 NucleusWobble) + 5,393 RCE constants (0 sorry)',
-      'HTML + archival PDF + LaTeX source twins for every study',
+      '202 Six-Kernel Lean 4.36.0 proofs (lut-adapt v3.7) + 5,393 RCE theorem constants across 6 checkers (0 sorry / 0 failures)',
+      'HTML + archival PDF + LaTeX source twins across 32 studies & 61 Chronicle essays',
     ],
   },
   {
@@ -30,14 +30,14 @@ export const LEARNING_MODALITIES: OpenLearningModality[] = [
     title: 'Living Figures & Hands-On Tutorials',
     url: 'https://research.openie.dev/tutorials/',
     accent: 'amber',
-    scope: '13 Interactive Labs',
-    subtitle: 'Step-by-step interactive notebooks, Compiled Agency cascade, FWHT codon inspectors, and M.2 thermal explorers',
+    scope: '14 Interactive Labs',
+    subtitle: 'Step-by-step interactive notebooks, Automation Pipelines bridge, 270-grammar Constellation, and M.2 thermal explorers',
     description:
-      'Manipulate Hill cooperativity exponents, cyanobacterial SepJ pore closure constants, Beneš 512×512 switch schedules, 64-codon LUT6 Walsh-Hadamard wobble masks, fanless XC7A200T M.2 thermal envelopes, and the 4-Stage Compiled Agency Cascade directly in the browser without installing toolchains.',
+      'Explore the 6-Gear Software Automation Pipelines cascade, 12,117 languages & 270 verified Tree-sitter grammars (131 constructs) in The Language Constellation, Hill cooperativity exponents, Beneš 512×512 switch schedules, 64-codon LUT6 wobble masks, and the 4-Stage Compiled Agency Cascade directly in the browser.',
     highlights: [
+      'Automation Pipelines & Language Constellation: /automation-pipelines/ & /constellation/ (12,117 languages, 270 verified Tree-sitter grammars at 100.0% round-trip, 131 constructs, rce @ 258cbb11 1,280/1,280 CapSandbox)',
       'Living Observatory: /living/compiled-agency/ (All 6/6 Shots + 6-Model Oct–Nov 2026 SOTA Shunt Panel on KV260 INA260 & Jetson Thor INA3221 measured_j @ 6a22dee)',
-      'Living Observatory: /living/communication-avalanche/ (4 instruments + 10 figures) & /living/lut-adapt/ (Beneš router & NVMe streaming)',
-      'Guided Tutorials: /tutorials/ — 13 Interactive Labs (including Lab 11 64-Codon Wobble FWHT, Lab 12 XC7A200T M.2 Thermal, & Lab 13 Compiled Agency)',
+      'Guided Tutorials: /tutorials/ — 14 Interactive Labs (including Lab 11 64-Codon Wobble, Lab 12 XC7A200T M.2 Thermal, Lab 13 Compiled Agency & Lab 14 Standards Spec Barrier)',
     ],
   },
   {
@@ -45,14 +45,14 @@ export const LEARNING_MODALITIES: OpenLearningModality[] = [
     title: 'Research TV & Research Radio',
     url: 'https://research.openie.dev/tv/?channel=avalanche',
     accent: 'indigo',
-    scope: '29 TV Studies · 145 Films · 17 Radio Eps',
-    subtitle: '29 studies (145 films across 29 voiced / 50 captioned languages), 29 [G0–G12] source sheets, and 17 multi-voice audio broadcasts',
+    scope: '32 TV Studies · 160 Films · 20 Radio Eps',
+    subtitle: '32 studies (160 films: 128 4-horizon HD + 32 vertical), 32 [G0–G12] source sheets, and 20 multi-voice audio broadcasts',
     description:
-      'Watch telescoping 15s / 45s / 90s / 3m + vertical visual explainers across 29 Research TV studies (145 films, 29 voiced / 50 captioned languages, 46 Braille HTML transcripts, @ a9de8d8 media J/min shunts) or listen to 17 structured Research Radio broadcasts (through ep17)—each paired with a [G0–G12] source sheet.',
+      'Watch telescoping 15s / 45s / 90s / 3m + 9:16 vertical visual explainers across 32 Research TV studies (160 plain-language films, 29+ voiced / 50 captioned languages, 46 Braille HTML transcripts, @ a9de8d8 media J/min shunts) or listen to 20 structured Research Radio broadcasts—backed by 10 standalone Apache-2.0 Replication Kits (5,175/5,175 CHECKSUMS.sha256).',
     highlights: [
-      'Research TV (/tv/?channel=avalanche): 29 studies (145 films, incl. Study #29 From Ephemeral Inference to Compiled Agency @ 6a22dee, 29 voiced / 50 captioned languages, 29 [G0–G12] source sheets)',
-      'Research Radio (/radio/?desk=avalanche): 17 broadcasts (incl. ep17 on Compiled Agency & 6-model SOTA shunts, plus ep15 on LUT6 codons)',
-      'Planetary Media Blueprint v1.0 (/blueprint/): Mulberry+Tawasol CC BY-SA 4.0 AAC symbols, 46 Braille HTML transcripts, and @ a9de8d8 physical media J/min shunt kit',
+      'Research TV (/tv/?channel=avalanche): 32 studies (160 films: 128 4-horizon HD + 32 9:16 vertical, 32 [G0–G12] source sheets)',
+      'Research Radio (/radio/?desk=avalanche): 20 multi-voice broadcasts covering Software Automation Pipelines, FormJEPA, Compiled Agency & LUT6 codons',
+      '10 Standalone Apache-2.0 Replication Kits (/replication/): 5,175/5,175 verified CHECKSUMS.sha256 + Planetary Media Blueprint v1.0 (/blueprint/)',
     ],
   },
 ];
@@ -83,7 +83,7 @@ export const SISTER_REFERENCES: SisterReferenceItem[] = [
     phase: 2,
     topicArea: 'Monographs, Data & Proofs',
     formalSignature: '[E] · [T] · [M] · measured_j / reported_j / est_j',
-    summary: 'Full-text research monographs (?depth=plain guides + 29 [G0–G12] source sheets), Lean 4.36.0 proof audits, living observatories, 13 interactive labs, 29 TV studies (145 films, 29 voiced / 50 captioned languages), 46 Braille transcripts, and 17 Radio broadcasts.',
+    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Automation Pipelines (/automation-pipelines/), 270-grammar Language Constellation (/constellation/), Lean 4.36.0 proof audits, 14 interactive labs, 32 TV studies (160 films), 20 Radio broadcasts, and 10 Apache-2.0 Replication Kits (5,175/5,175 SHA-256).',
     tvUrl: 'https://research.openie.dev/tv/?channel=avalanche',
     radioUrl: 'https://research.openie.dev/radio/?desk=avalanche',
   },
