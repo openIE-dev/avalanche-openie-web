@@ -645,25 +645,25 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
   <div class="grid grid-cols-1 lg:grid-cols-3 gap-8" data-reveal>
     {LEARNING_MODALITIES.map((m) => (
       <div class:list={[
-        "glass-card spotlight-card p-8 flex flex-col justify-between space-y-5",
+        "glass-card spotlight-card p-8 flex flex-col justify-between space-y-5 min-w-0",
         m.accent === 'amber' ? "border-brand-amber/30" : m.accent === 'cyan' ? "border-brand-cyan/35" : "border-brand-indigo/35"
       ]}>
-        <div class="space-y-3">
-          <div class="flex items-center justify-between gap-2 font-mono text-[10.5px] uppercase tracking-wider">
+        <div class="space-y-3 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10.5px] uppercase tracking-wider">
             <span class={m.accent === 'amber' ? "text-brand-amber font-bold" : m.accent === 'cyan' ? "text-brand-cyan font-bold" : "text-brand-indigo font-bold"}>{m.kind}</span>
             <span class="text-brand-gray">{m.scope}</span>
           </div>
           <a href={m.url} class="block font-display text-xl font-bold text-brand-white hover:text-brand-cyan no-underline transition-colors">
             {m.title} &nearr;
           </a>
-          <div class="font-mono text-xs text-brand-light">{m.subtitle}</div>
-          <p class="font-body text-sm text-brand-slate leading-relaxed">{m.description}</p>
+          <div class="font-mono text-xs text-brand-light break-words [overflow-wrap:anywhere]">{m.subtitle}</div>
+          <p class="font-body text-sm text-brand-slate leading-relaxed break-words [overflow-wrap:anywhere]">{m.description}</p>
         </div>
         <ul class="space-y-2 pt-4 border-t border-brand-border font-mono text-[11px] text-brand-light">
           {m.highlights.map((h) => (
-            <li class="flex items-start gap-2">
-              <span class="text-brand-cyan mt-0.5">&bull;</span>
-              <span>{h}</span>
+            <li class="flex items-start gap-2 min-w-0">
+              <span class="text-brand-cyan mt-0.5 shrink-0">&bull;</span>
+              <span class="min-w-0 break-words [overflow-wrap:anywhere]">{h}</span>
             </li>
           ))}
         </ul>
@@ -685,8 +685,8 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {SISTER_REFERENCES.map((s) => (
-        <div class="glass-card spotlight-card p-7 flex flex-col justify-between space-y-5">
-          <div class="space-y-2.5">
+        <div class="glass-card spotlight-card p-7 flex flex-col justify-between space-y-5 min-w-0">
+          <div class="space-y-2.5 min-w-0">
             <div class="flex items-center justify-between gap-2">
               <span class:list={[
                 "font-mono text-[10.5px] px-2.5 py-0.5 rounded-full border font-semibold",
@@ -716,7 +716,7 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
               {s.formalSignature}
             </div>
 
-            <p class="font-body text-xs sm:text-sm text-brand-slate leading-relaxed">
+            <p class="font-body text-xs sm:text-sm text-brand-slate leading-relaxed break-words [overflow-wrap:anywhere]">
               {s.summary}
             </p>
           </div>
