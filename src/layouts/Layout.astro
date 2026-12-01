@@ -100,12 +100,14 @@ const isHome = pathname === '/' || pathname === '';
             <span>Explore</span>
             <span class="text-[10px] opacity-70" aria-hidden="true">&#9662;</span>
           </summary>
-          <div class="lg:absolute lg:right-0 lg:mt-3 lg:w-60 lg:rounded-2xl lg:border lg:border-brand-border lg:bg-brand-dark/95 lg:backdrop-blur-xl lg:p-2 lg:shadow-2xl max-lg:mt-3 max-lg:flex max-lg:flex-col max-lg:gap-2">
+          <div class="lg:absolute lg:right-0 lg:mt-3 lg:w-64 lg:rounded-2xl lg:border lg:border-brand-border lg:bg-brand-dark/95 lg:backdrop-blur-xl lg:p-2 lg:shadow-2xl max-lg:mt-3 max-lg:flex max-lg:flex-col max-lg:gap-2">
             <a href="/#science" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-light no-underline hover:bg-brand-cyan/10 hover:text-brand-cyan transition-colors">Ratchet Science</a>
             <a href="/#forcing" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-slate no-underline hover:bg-brand-cyan/10 hover:text-brand-white transition-colors">Forcing Simulator</a>
             <a href="/ecosystem" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-slate no-underline hover:bg-brand-cyan/10 hover:text-brand-white transition-colors">Open Resources</a>
+            <a href="https://cleanroom.openie.dev/workbench/" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-emerald no-underline hover:bg-brand-emerald/10 transition-colors">RCEdit Studio (1:1) &nearr;</a>
+            <a href="https://cleanroom.openie.dev/" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-cyan no-underline hover:bg-brand-cyan/10 transition-colors">Cleanroom &nearr;</a>
+            <a href="https://research.openie.dev/constellation/" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-cyan no-underline hover:bg-brand-cyan/10 transition-colors">Living Constellation (855/855) &nearr;</a>
             <a href="https://research.openie.dev/automation-pipelines/" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-emerald no-underline hover:bg-brand-emerald/10 transition-colors">Automation Pipelines &nearr;</a>
-            <a href="https://research.openie.dev/constellation/" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-cyan no-underline hover:bg-brand-cyan/10 transition-colors">Language Constellation (270) &nearr;</a>
             <a href="https://research.openie.dev/living/compiled-agency/" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-cyan no-underline hover:bg-brand-cyan/10 transition-colors">Compiled Agency Simulator &nearr;</a>
             <a href="https://research.openie.dev/tv/?channel=avalanche" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-amber no-underline hover:bg-brand-amber/10 transition-colors">&#9654; Research TV (160) &nearr;</a>
             <a href="https://research.openie.dev/radio/?desk=avalanche" class="block px-3.5 py-2 rounded-xl font-body text-[13px] text-brand-slate no-underline hover:bg-brand-cyan/10 hover:text-brand-cyan transition-colors">&#9673; Research Radio (20) &nearr;</a>
@@ -164,8 +166,10 @@ const isHome = pathname === '/' || pathname === '';
           <div>
             <div class="font-mono text-[10px] text-brand-cyan tracking-[2px] uppercase mb-3">Primary Research &amp; Labs</div>
             <div class="space-y-2">
+              <a href="https://cleanroom.openie.dev/workbench/" class="block font-body text-[12.5px] text-brand-emerald font-medium no-underline hover:text-brand-white transition-colors">RCEdit Studio (1:1 Workbench)</a>
+              <a href="https://cleanroom.openie.dev/" class="block font-body text-[12.5px] text-brand-cyan font-medium no-underline hover:text-brand-white transition-colors">Cleanroom</a>
+              <a href="https://research.openie.dev/constellation/" class="block font-body text-[12.5px] text-brand-cyan font-medium no-underline hover:text-brand-white transition-colors">Living Constellation (3-Axis)</a>
               <a href="https://research.openie.dev/automation-pipelines/" class="block font-body text-[12.5px] text-brand-emerald font-medium no-underline hover:text-brand-white transition-colors">Automation Pipelines Bridge</a>
-              <a href="https://research.openie.dev/constellation/" class="block font-body text-[12.5px] text-brand-cyan font-medium no-underline hover:text-brand-white transition-colors">Language Constellation (270)</a>
               <a href="https://blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/" class="block font-body text-[12.5px] text-brand-emerald font-medium no-underline hover:text-brand-white transition-colors">Capstone Position Essay</a>
               <a href="https://research.openie.dev/living/compiled-agency/" class="block font-body text-[12.5px] text-brand-cyan font-medium no-underline hover:text-brand-white transition-colors">Compiled Agency Simulator</a>
               <a href="https://blog.openie.dev" class="block font-body text-[12.5px] text-brand-amber no-underline hover:text-brand-gold transition-colors">Chronicle (61)</a>
@@ -212,7 +216,7 @@ const isHome = pathname === '/' || pathname === '';
 
       <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-brand-border flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
         <p class="font-body text-[11.5px] text-brand-gray">&copy; {new Date().getFullYear()} Open Interface Engineering &middot; Educational Monograph Series. Free to read, link, and cite with attribution.</p>
-        <p class="font-mono text-[10.5px] text-brand-gray">Signed Provenance &middot; Self-Checked &middot; <span class="text-brand-cyan">measured_j</span> &perp; <span class="text-brand-indigo">reported_j</span> &perp; <span class="text-brand-amber">est_j</span> &perp; <span>unmetered</span></p>
+        <p class="font-mono text-[10.5px] text-brand-gray">Signed Provenance &middot; CalibratedInstrument &perp; OnChipCounter &perp; Estimator &middot; <span class="text-brand-cyan">measured_j</span> &perp; <span class="text-brand-indigo">reported_j</span> &perp; <span class="text-brand-amber">est_j</span> &perp; <span>unmetered</span></p>
       </div>
     </footer>
 
