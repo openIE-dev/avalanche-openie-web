@@ -27,17 +27,17 @@ export const LEARNING_MODALITIES: OpenLearningModality[] = [
   },
   {
     kind: '02 · Interactive Labs & Observatories',
-    title: 'N64 Minimum Basis, 13-VCS Ingest & Labs',
+    title: 'Lux Design Gate, N64 Basis, 13-VCS & Labs',
     url: 'https://cleanroom.openie.dev/workbench/',
     accent: 'amber',
-    scope: 'N64 v0.8.0 · 13-VCS · HMI · CI/HIL · 14 Labs',
-    subtitle: 'N64 Minimum Basis Nucleus (v0.8.0, u64), Local/GitHub 13-VCS Ingest, 5-View Spatial HMI, Governance & 14 labs',
+    scope: 'lux-gate · N64 v0.8.0 · 13-VCS · 14 Labs',
+    subtitle: 'Lux Deterministic Design Control Plane (~309 µs/screen), N64 Basis (v0.8.0), 13-VCS Ingest, Spatial HMI & 14 labs',
     description:
-      'Step into openIE-dev/universal-coding-basis (N64 v0.8.0: 12 pure-Rust #![forbid(unsafe_code)] crates bridged into rce competence-catalog::nucleus_basis @ b5afc79 & rceforge::universal_coding_basis) and Cleanroom & RCEdit Studio 0.5.0: explore the interactive 8×8 N64 periodic grid (rcecli nucleus), Local Folder Picker & GitHub URL Universal Ingestion across 13 VCSs (100.0% SHA-256 LosslessFileCapsule), 5-View Comprehension Spatial HMI (A2UI 1.0, 0.0 W RAP), 5-Gate SARIF 2.1.0 & HIL OTA Governance, Day-2 Maintenance, and 14 guided browser labs.',
+      'Step into the Lux Deterministic Design Control Plane (lux-design-control-plane → rceforge::design_control_plane, rcecli design, lux-gate, ?power=design MCP: 185/185 tests governing Claude Design, Google Stitch, Vercel v0, Cursor, Figma Make, Paper & Subframe), openIE-dev/universal-coding-basis (N64 v0.8.0: 12 #![forbid(unsafe_code)] crates), 13-VCS Universal Ingest, 5-View Comprehension Spatial HMI, 5-Gate SARIF 2.1.0 & HIL OTA Governance, and 14 guided browser labs.',
     highlights: [
-      'N64 Minimum Basis Nucleus (v0.8.0, github.com/openIE-dev/universal-coding-basis & cleanroom.openie.dev/how/#n64-basis-infographic): 8×8 settled CS strata (V0..V7, C0..C7, S0..S7, R0..R7, T0..T7, E0..E7, M0..M7, G0..G7) = single-cycle NucleusFootprint(u64) + 10,240-bit JouleDB Amorphic VSA hologram + 24 software molecules (0xffffffffffffffff 64/64 bits); VERIFIED_PASS across 512/512 Spec != Impl mutants (384 → 64 6.0× collapse, 0/640 alpha drift), 0-token CoW SWE-sweep (12/12), COBOL/Fortran/C89/PL-SQL (128/128), 8-Station 128 B UCB1 (N*=4, 8/8 SAP-F1..F8), OFPN Prolly-Merkle VCS (0 vs 12 diff3), #![no_std] Kepler 4 KB (72,64) SECDED LUT6 + 500 Hz 11,428 pJ wca.commit.v1, 3-ISA Omni (240/240, 22 fabrics, 48 langs, Stitch 1.64×, DNULLMM1), 5-Plane Blueprints (128 RLS, 24 factories), Day-30 VOPR DST (512 seeds / 32,768 events, 384/384 Cedar), and WCAG 2.2 AA 28-viewport Calm Surface (94 external platforms audited)',
-      'Local Disk & GitHub URL Universal 13-VCS Ingest (#universal-ingest-infographic & /workbench/): 13 VCSs, 100.0% SHA-256 LosslessFileCapsule + 11-IDE importer & deterministic rcecli enterprise + 5-View Comprehension Spatial HMI (#comprehension-infographic: A2UI 1.0, 0.0 W RAP, Perfetto + OTLP/JSON, Shared AGENTS.md)',
-      'Governance Spine (#governance-infographic: 5-Gate PR SARIF 2.1.0 & 0-Byte De Bruijn skip, 100-PR ROI, Physical-AI HIL Fleet OTA ISO/TS 15066 & EU 2023/1230) + Day-2 Universe (#maintenance-infographic) + 855/855 Constellation (/constellation/) + 14 Labs (/tutorials/)',
+      'Lux Deterministic Design Control Plane (cleanroom.openie.dev/how/#design-control-plane-infographic & /workbench/): (1) Open-Spec System of Record across W3C DTCG JSON ($type/$value), Component Catalog & DESIGN.md with round-trip Figma JSON & Penpot / OpenPencil (.pen), (2) ~309 µs/screen 0-LLM gate & auto-fixer (0/50 false blocks on 100-screen multi-vendor golden set, 50/50 defective screens caught, 94.3% violations auto-fixed 350 → 20), (3) Continuous Design Drift Monitor + OASIS SARIF 2.1.0, (4) Google A2UI 1.0 Component Catalog & runtime policy (zeroArbitraryHtml: true)',
+      'N64 Minimum Basis Nucleus (v0.8.0, github.com/openIE-dev/universal-coding-basis & #n64-basis-infographic): 8×8 settled CS strata (V0..G7 = NucleusFootprint(u64) + 10,240-bit VSA hologram + 24 molecules 0xffffffffffffffff); VERIFIED_PASS across 512/512 Spec != Impl mutants, 0-token CoW SWE-sweep, OFPN VCS, #![no_std] Kepler 4 KB (72,64) SECDED LUT6 + 11,428 pJ wca.commit.v1, 3-ISA Omni, VOPR DST & 94 audited platforms',
+      'Local/GitHub 13-VCS Ingest (#universal-ingest-infographic: 100.0% SHA-256 LosslessFileCapsule + rcecli enterprise) + 5-View Spatial HMI (#comprehension-infographic) + CI/HIL Governance (#governance-infographic) + Day-2 Universe (#maintenance-infographic) + 855/855 Constellation (/constellation/) + 14 Labs (/tutorials/)',
     ],
   },
   {
@@ -85,7 +85,7 @@ export const SISTER_REFERENCES: SisterReferenceItem[] = [
     phase: 2,
     topicArea: 'Monographs, Manifold & Proofs',
     formalSignature: '[E] · [T] · [M] · CalibratedInstrument / OnChipCounter / Estimator',
-    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), N64 Minimum Basis Nucleus v0.8.0 (github.com/openIE-dev/universal-coding-basis, rce @ b5afc79 & cleanroom.openie.dev/how/#n64-basis-infographic: 12 #![forbid(unsafe_code)] crates, 8×8 NucleusFootprint(u64), 10,240-bit VSA hologram, 512/512 mutants, 0-token SWE-sweep, OFPN, Kepler (72,64) SECDED LUT6 + 11,428 pJ latch, 3-ISA Omni, VOPR DST, 94 platforms) + Local Disk & GitHub URL Universal 13-VCS Ingest (#universal-ingest-infographic & /workbench/) + 5-View Comprehension Spatial HMI (#comprehension-infographic) + Lifecycle Governance Spine (#governance-infographic) + Day-2 Universe (#maintenance-infographic), 855/855 Living Constellation (/constellation/), Lean 4.36.0 proofs, 14 labs, 160 TV films, 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
+    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Lux Deterministic Design Control Plane (cleanroom.openie.dev/how/#design-control-plane-infographic, rceforge::design_control_plane, lux-gate: ~309 µs/screen 0-LLM gate, 0/50 false blocks, 94.3% auto-fix, W3C DTCG/Figma/.pen/DESIGN.md & Google A2UI 1.0 across Claude Design, Stitch, v0, Cursor, Figma Make, Paper & Subframe) + N64 Minimum Basis Nucleus v0.8.0 (github.com/openIE-dev/universal-coding-basis, rce @ b5afc79 & #n64-basis-infographic) + 13-VCS Universal Ingest (#universal-ingest-infographic) + 5-View Spatial HMI (#comprehension-infographic) + Lifecycle Governance Spine (#governance-infographic) + Day-2 Universe (#maintenance-infographic), 855/855 Constellation (/constellation/), Lean 4.36.0 proofs, 14 labs, 160 TV films, 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
     tvUrl: 'https://research.openie.dev/tv/?channel=avalanche',
     radioUrl: 'https://research.openie.dev/radio/?desk=avalanche',
   },

@@ -26,6 +26,12 @@
           &#9638; RCEdit Studio 0.5
         </a>
         <a
+          href="https://cleanroom.openie.dev/how/#design-control-plane-infographic"
+          class="text-brand-cyan font-semibold no-underline hover:underline tracking-normal normal-case"
+        >
+          &#9671; Lux Design Gate
+        </a>
+        <a
           href="https://cleanroom.openie.dev/how/#n64-basis-infographic"
           class="text-brand-amber font-semibold no-underline hover:underline tracking-normal normal-case"
         >
@@ -229,12 +235,22 @@
               Depth 2 &middot; Visual &amp; Hands-On
             </span>
             <span class="font-body text-xs text-brand-slate ml-3 hidden sm:inline">
-              N64 Minimum Basis (v0.8.0), Local/GitHub 13-VCS Ingest, Spatial HMI, Governance &amp; Planetary Well (1,315)
+              Lux Design Control Plane, N64 Basis (v0.8.0), 13-VCS Ingest, Spatial HMI, Governance &amp; Planetary Well (1,315)
             </span>
           </div>
           <span class="gw-chevron font-mono text-xs text-brand-cyan transition-transform shrink-0" aria-hidden="true">&#9662;</span>
         </summary>
         <div class="px-6 pb-6 pt-4 border-t border-brand-border grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <a
+            href="https://cleanroom.openie.dev/how/#design-control-plane-infographic"
+            class="p-5 rounded-xl border border-brand-cyan/50 bg-brand-dark/40 no-underline hover:border-brand-cyan transition-colors block min-w-0"
+          >
+            <div class="font-mono text-[10px] text-brand-cyan uppercase tracking-wider">Lux Control Plane &middot; ~309 &micro;s/screen &middot; 0-LLM</div>
+            <div class="font-display text-base font-bold text-brand-white mt-1.5">Lux Design Control Plane Infographic &nearr;</div>
+            <p class="font-body text-xs text-brand-slate mt-2 leading-relaxed m-0">
+              Neutral 4-part control plane for Claude Design, Stitch, v0, Cursor, Figma Make, Paper &amp; Subframe (<code class="code-chip">0/50</code> false blocks, <code class="code-chip">94.3%</code> auto-fix, <code class="code-chip">A2UI 1.0</code>).
+            </p>
+          </a>
           <a
             href="https://cleanroom.openie.dev/how/#n64-basis-infographic"
             class="p-5 rounded-xl border border-brand-amber/50 bg-brand-dark/40 no-underline hover:border-brand-amber transition-colors block min-w-0"
@@ -310,9 +326,9 @@
             class="p-5 rounded-xl border border-brand-emerald/35 bg-brand-dark/40 no-underline hover:border-brand-emerald transition-colors block min-w-0"
           >
             <div class="font-mono text-[10px] text-brand-emerald uppercase tracking-wider">Full-Screen 1:1 Workbench &middot; 0.5.0</div>
-            <div class="font-display text-base font-bold text-brand-white mt-1.5">RCEdit Studio (N64 &amp; Local/GitHub Ingest) &nearr;</div>
+            <div class="font-display text-base font-bold text-brand-white mt-1.5">RCEdit Studio (Design, N64 &amp; Ingest) &nearr;</div>
             <p class="font-body text-xs text-brand-slate mt-2 leading-relaxed m-0">
-              Interactive <code class="code-chip">8&times;8</code> N64 periodic grid (<code class="code-chip">rcecli nucleus</code>), Local Folder Picker &amp; GitHub URL universal ingestion, 5-View Spatial HMI, and 5-Gate CI/HIL OTA live.
+              Run <code class="code-chip">rcecli design</code> / <code class="code-chip">lux-gate</code>, interactive <code class="code-chip">8&times;8</code> N64 grid (<code class="code-chip">rcecli nucleus</code>), Local/GitHub 13-VCS ingest, 5-View Spatial HMI, and CI/HIL OTA live.
             </p>
           </a>
           <a
@@ -358,7 +374,7 @@
               Depth 3 &middot; Builder &amp; Evidence
             </span>
             <span class="font-body text-xs text-brand-slate ml-3 hidden sm:inline">
-              N64 Minimum Basis (v0.8.0) &middot; 13-VCS Universal Ingest &middot; Spatial HMI &middot; Governance &amp; Day-2 (0.5.0)
+              Lux Design Control Plane &middot; N64 Minimum Basis (v0.8.0) &middot; 13-VCS Ingest &middot; Spatial HMI &amp; Governance
             </span>
           </div>
           <span class="gw-chevron font-mono text-xs text-brand-cyan transition-transform shrink-0" aria-hidden="true">&#9662;</span>
@@ -371,6 +387,47 @@
             <span class="font-mono text-[11px] text-brand-cyan break-words">
               measured_j &perp; reported_j &perp; est_j &perp; unmetered
             </span>
+          </div>
+
+          <!-- Lux Deterministic Design Control Plane (lux-design-control-plane -> rceforge::design_control_plane) -->
+          <div class="p-5 rounded-xl border border-brand-cyan/50 bg-brand-cyan/[0.04] space-y-3.5 min-w-0">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="font-mono text-[10.5px] uppercase tracking-wider text-brand-cyan font-bold">
+                Lux Deterministic Design Control Plane &middot; Neutral 4-Part, 1-Loop Multi-Vendor UI Gate
+              </div>
+              <div class="font-mono text-[10.5px] text-brand-slate break-words [overflow-wrap:anywhere]">
+                lux-design-control-plane &rarr; rceforge::design_control_plane &middot; rcecli design &middot; lux-gate &middot; MCP ?power=design &middot; 185/185 tests
+              </div>
+            </div>
+            <p class="font-body text-xs text-brand-light leading-relaxed m-0 break-words [overflow-wrap:anywhere]">
+              Extracted across <code class="code-chip">lux-a11y</code>, <code class="code-chip">lux-figma</code>, <code class="code-chip [overflow-wrap:anywhere]">lux-design-system-extractor</code>, <code class="code-chip">lux-design-verify</code>, and <code class="code-chip">lux-control-plane</code> (<code class="code-chip">185/185</code> passing tests) to deterministically govern UI generated by <strong class="text-brand-white">Claude Design, Google Stitch, Vercel v0, Cursor, Figma Make, Paper, and Subframe</strong>:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs font-body text-brand-slate">
+              <div class="p-3.5 rounded-lg border border-brand-border bg-brand-dark/55 min-w-0">
+                <strong class="text-brand-white font-mono text-[10.5px] uppercase block mb-1">1. Open-Spec System of Record (DTCG + Figma + .pen)</strong>
+                Keeps W3C <code class="code-chip">DTCG</code> JSON (<code class="code-chip">$type</code>/<code class="code-chip">$value</code>), Component Catalog with variants &amp; interactive states, and <code class="code-chip">DESIGN.md</code> in git next to code with bidirectional conversion across Code, <code class="code-chip">Figma JSON</code> (round-trip verified), <code class="code-chip">Penpot / OpenPencil (.pen)</code>, and <code class="code-chip">DESIGN.md</code>.
+              </div>
+              <div class="p-3.5 rounded-lg border border-brand-border bg-brand-dark/55 min-w-0">
+                <strong class="text-brand-white font-mono text-[10.5px] uppercase block mb-1">2. ~309 &micro;s/screen 0-LLM Design Gate &amp; 94.3% Auto-Fixer</strong>
+                Checks WCAG 2.2 contrast/ARIA, token resolution, component-reference integrity, <code class="code-chip">4px</code> spacing grid, modular type scale, focus order, and layout overflow in <code class="code-chip">~309 &micro;s/screen</code> (<code class="code-chip">0</code> model calls): <strong class="text-brand-white"><code class="code-chip">0/50</code> false blocks</strong> on the <code class="code-chip">100</code>-screen multi-vendor golden set, <code class="code-chip">50/50</code> defective screens caught, and <strong class="text-brand-white"><code class="code-chip">94.3%</code> deterministic auto-fix</strong> (<code class="code-chip">350 &rarr; 20</code>).
+              </div>
+              <div class="p-3.5 rounded-lg border border-brand-border bg-brand-dark/55 min-w-0">
+                <strong class="text-brand-white font-mono text-[10.5px] uppercase block mb-1">3. Continuous Design Drift Monitor &amp; OASIS SARIF 2.1.0</strong>
+                Computes per-file alignment percentage and owner attribution continuously across repositories, wiring into CLI/MCP pre-commit hooks and GitHub PR checks via <code class="code-chip">OASIS SARIF 2.1.0</code>.
+              </div>
+              <div class="p-3.5 rounded-lg border border-brand-border bg-brand-dark/55 min-w-0">
+                <strong class="text-brand-white font-mono text-[10.5px] uppercase block mb-1">4. Google A2UI 1.0 Component Catalog &amp; UI Policy</strong>
+                Compiles W3C <code class="code-chip">DTCG</code> tokens and verified component variants into enforceable <strong class="text-brand-white">Google <code class="code-chip">A2UI 1.0</code></strong> runtime policies (<code class="code-chip [overflow-wrap:anywhere]">zeroArbitraryHtml: true</code>).
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-1 font-mono text-[11px]">
+              <a href="https://cleanroom.openie.dev/workbench/" class="px-3 py-1.5 rounded-lg bg-brand-cyan text-brand-dark font-semibold no-underline hover:bg-brand-emerald transition-colors">
+                Open Lux Design Control Plane (RCEdit 0.5.0) &nearr;
+              </a>
+              <a href="https://cleanroom.openie.dev/how/#design-control-plane-infographic" class="px-3 py-1.5 rounded-lg border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan font-semibold no-underline hover:bg-brand-cyan/20 transition-colors">
+                Lux Design Control Plane Infographic &nearr;
+              </a>
+            </div>
           </div>
 
           <!-- N64 Minimum Basis Nucleus (v0.8.0) & Local Disk / GitHub URL Universal Ingestion -->
