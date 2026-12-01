@@ -27,17 +27,17 @@ export const LEARNING_MODALITIES: OpenLearningModality[] = [
   },
   {
     kind: '02 · Interactive Labs & Observatories',
-    title: 'Spatial HMI, Governance, Day-2 & Labs',
+    title: '13-VCS Factory, Spatial HMI, Governance & Labs',
     url: 'https://cleanroom.openie.dev/workbench/',
     accent: 'amber',
-    scope: 'RCEdit 0.5.0 · Spatial HMI · CI/HIL · 14 Labs',
-    subtitle: 'Comprehension Spatial HMI (A2UI 1.0, 0.0 W RAP), Governance Spine, Day-2 Universe, 3-Axis Constellation & 14 labs',
+    scope: 'RCEdit 0.5.0 · 13-VCS · HMI · CI/HIL · 14 Labs',
+    subtitle: 'Universal 13-VCS Ingest & Enterprise Factory, 5-View Comprehension HMI, Governance Spine, Day-2 Universe & 14 labs',
     description:
-      'Step into Cleanroom & RCEdit Studio 0.5.0 across the Inference-Spatial Comprehension HMI & 2026 Protocol Stack (rceforge::spatial_hmi, rcecli spatial, ?power=spatial: 1 Live Model & 5 Synchronized Views, Explore | Direct | Review modes, 8 Bertin channels, Google A2UI 1.0, 0.0 W RAP suspend/resume, Perfetto + OTLP/JSON, Shared AGENTS.md Generator), the Lifecycle Governance Spine (ci-gate | repo-ingest | hil-ota), the Day-2 Maintenance Universe, the 855/855 Living Constellation, and 14 guided browser labs.',
+      'Step into Cleanroom & RCEdit Studio 0.5.0 across the Universal 13-VCS Ingest & Deterministic Enterprise Factory (rceforge::universal_ingest_factory, rcecli ingest | vcs-export | enterprise: 13 VCSs, 100.0% SHA-256 LosslessFileCapsule + 11-IDE importer, BrownfieldArcheology, AtomicMonorepoRefactor, MainframeStackTransform, EnterpriseComplianceDossier), the 5-View Comprehension Spatial HMI (A2UI 1.0, 0.0 W RAP, Perfetto + OTLP/JSON), the Lifecycle Governance Spine (ci-gate | repo-ingest | hil-ota), the Day-2 Maintenance Universe, and 14 guided browser labs.',
     highlights: [
-      'Comprehension-First Spatial HMI & 2026 Protocol Stack (0.5.0): cleanroom.openie.dev/how/#comprehension-infographic & cleanroom.openie.dev/workbench/ — solves 58% comprehension spend [Xia 2018], METR +19% slowdown & +91%–441% PR review bloat via 1 Live Model & 5 Synchronized Views (Purpose-First Capability Map with Ink & Switch malleable regions, 3D Hypergraph, Liquid Code, Timeline + Hazel Livelit ?hole, 4-ISA Hotspots), 3 Modes, 8 Bertin Okabe-Ito channels (Diamond Agent silhouette & Brier Active Review Gate), Google A2UI 1.0 (0 arbitrary HTML), AWS Infinity / UC Berkeley Hydro RAP (0.0 W suspend), Perfetto + OTLP/JSON & Shared AGENTS.md Generator',
-      'Software & Physical-AI Lifecycle Governance Spine (0.5.0): cleanroom.openie.dev/how/#governance-infographic — (1) Zero-Config 5-Gate CI + OASIS SARIF 2.1.0 & 0-Byte De Bruijn rename skip, (2) 855-language Real-Repo Ingestor & 100-PR ROI (>94% token & 30.4 µJ INA3221 savings), (3) Physical-AI HIL Fleet OTA Certifier (Lore FastCDC capsules, 1,000-tick contact twin, ISO/TS 15066, WCET 0 missed deadlines & EU 2023/1230 technical files)',
-      'Day-2 Maintenance Universe (#maintenance-infographic: Strangler-Fig cutovers, 0-bump CVE Surgeon, ddmin 855-lang Vaccines, clone collapse) + 3-Axis Constellation (/constellation/: 855/855 Linguist, 270 grammars, 52 AI-native) + 14 Labs (/tutorials/)',
+      'Universal 13-VCS Ingest, 100.0% Any-File Capsule & Enterprise Factory (0.5.0): cleanroom.openie.dev/how/#universal-ingest-infographic & /workbench/ — (1) Bidirectional DAG & lock bridge across 13 VCSs (Git, Jujutsu jj, Meta Sapling sl, Mercurial hg, Subversion svn, Perforce p4 +l → Lore BinaryAssetLock, Epic Lore, Fossil, Pijul, Darcs, Bazaar/Breezy, CVS/RCS/SCCS, archives), (2) 100.0% byte-exact LosslessFileCapsule (SHA-256(rehydrated) == SHA-256(original) across 855 languages, .ipynb, SQL/Protobuf/OpenAPI, DOCX/PDF, .glb/.mjcf/.step/.kicad_pcb, Wasm/ELF, UTF-16/CRLF) + 11-IDE importer, (3) Deterministic rcecli enterprise (BrownfieldArcheology, AtomicMonorepoRefactor, MainframeStackTransform, SpecToVcsWorkOrder, EnterpriseComplianceDossier)',
+      'Comprehension-First Spatial HMI & 2026 Protocol Stack (#comprehension-infographic): 1 Live Model & 5 Synchronized Views (Purpose-First Capability Map, 3D Hypergraph, Liquid Code, Timeline + Hazel Livelit ?hole, 4-ISA Hotspots), 3 Modes, 8 Bertin Okabe-Ito channels (Diamond Agent silhouette & Brier Active Review Gate), Google A2UI 1.0 (0 arbitrary HTML), AWS Infinity / UC Berkeley Hydro RAP (0.0 W suspend), Perfetto + OTLP/JSON & Shared AGENTS.md Generator',
+      'Governance Spine (#governance-infographic: 5-Gate PR SARIF 2.1.0 & 0-Byte De Bruijn skip, 100-PR ROI, Physical-AI HIL Fleet OTA ISO/TS 15066 & EU 2023/1230) + Day-2 Universe (#maintenance-infographic) + 855/855 Constellation (/constellation/) + 14 Labs (/tutorials/)',
     ],
   },
   {
@@ -85,7 +85,7 @@ export const SISTER_REFERENCES: SisterReferenceItem[] = [
     phase: 2,
     topicArea: 'Monographs, Manifold & Proofs',
     formalSignature: '[E] · [T] · [M] · CalibratedInstrument / OnChipCounter / Estimator',
-    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Cleanroom & RCEdit Studio 0.5.0 Comprehension Spatial HMI & 2026 Protocol Stack (cleanroom.openie.dev/how/#comprehension-infographic & /workbench/: 1 Live Model & 5 Synchronized Views, 3 Modes, 8 Bertin channels, Google A2UI 1.0, 0.0 W RAP, Perfetto + OTLP/JSON, Shared AGENTS.md) + Lifecycle Governance Spine (#governance-infographic: 5-Gate PR SARIF 2.1.0, 100-PR Repo ROI, Physical-AI HIL Fleet OTA ISO/TS 15066 & EU 2023/1230) + Day-2 Maintenance Universe (#maintenance-infographic), 3-Axis Living Constellation (/constellation/: 855/855 Linguist, 270 grammars, 52 AI-native), Lean 4.36.0 proofs, 14 labs, 160 TV films, 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
+    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Cleanroom & RCEdit Studio 0.5.0 Universal 13-VCS Ingest & Enterprise Factory (cleanroom.openie.dev/how/#universal-ingest-infographic & /workbench/: 13 VCSs, 100.0% SHA-256 LosslessFileCapsule + 11-IDE importer, deterministic rcecli enterprise) + Comprehension Spatial HMI & 2026 Protocol Stack (#comprehension-infographic: 5 Views, A2UI 1.0, 0.0 W RAP, Perfetto + OTLP/JSON, Shared AGENTS.md) + Lifecycle Governance Spine (#governance-infographic: 5-Gate SARIF 2.1.0, 100-PR ROI, HIL Fleet OTA ISO/TS 15066 & EU 2023/1230) + Day-2 Maintenance Universe (#maintenance-infographic), 855/855 Living Constellation (/constellation/), Lean 4.36.0 proofs, 14 labs, 160 TV films, 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
     tvUrl: 'https://research.openie.dev/tv/?channel=avalanche',
     radioUrl: 'https://research.openie.dev/radio/?desk=avalanche',
   },
