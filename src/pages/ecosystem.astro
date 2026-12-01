@@ -56,9 +56,9 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
 
       <g transform="translate(34, 162)">
         <rect width="290" height="82" rx="8" fill="var(--svg-panel)" stroke="rgba(245,158,11,0.4)" stroke-width="1.2" />
-        <text x="16" y="24" font-family="JetBrains Mono, monospace" font-size="10" fill="#F5B70B">MANIFOLD &amp; DAY-2 RCEDIT 0.5</text>
+        <text x="16" y="24" font-family="JetBrains Mono, monospace" font-size="10" fill="#F5B70B">GOVERNANCE, DAY-2 &amp; MANIFOLD</text>
         <text x="16" y="45" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="var(--svg-text)">/constellation/ &amp; Cleanroom</text>
-        <text x="16" y="65" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--svg-muted)">855/855 Linguist &middot; Day-2 Maintain &middot; 14 Labs</text>
+        <text x="16" y="65" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--svg-muted)">CI/HIL Spine &middot; Day-2 &middot; 855/855 &middot; 14 Labs</text>
       </g>
 
       <!-- Right: TV/Radio & Sister References -->
@@ -93,22 +93,22 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
     </h2>
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
       {LEARNING_MODALITIES.map((m) => (
-        <div class="glass-card p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2.5">
-            <div class="flex items-center justify-between font-mono text-[10.5px] uppercase tracking-wider">
+        <div class="glass-card p-6 flex flex-col justify-between space-y-4 min-w-0">
+          <div class="space-y-2.5 min-w-0">
+            <div class="flex flex-wrap items-center justify-between gap-1 font-mono text-[10.5px] uppercase tracking-wider">
               <span class="text-brand-cyan font-bold">{m.kind}</span>
               <span class="text-brand-gray">{m.scope}</span>
             </div>
             <a href={m.url} class="block font-display text-xl font-bold text-brand-white hover:text-brand-cyan no-underline">
               {m.title} &nearr;
             </a>
-            <p class="font-body text-sm text-brand-slate leading-relaxed">{m.description}</p>
+            <p class="font-body text-sm text-brand-slate leading-relaxed break-words [overflow-wrap:anywhere]">{m.description}</p>
           </div>
           <ul class="space-y-1.5 pt-3 border-t border-brand-border font-mono text-[11px] text-brand-light">
             {m.highlights.map((h) => (
-              <li class="flex items-start gap-2">
-                <span class="text-brand-amber">&bull;</span>
-                <span>{h}</span>
+              <li class="flex items-start gap-2 min-w-0">
+                <span class="text-brand-amber shrink-0">&bull;</span>
+                <span class="min-w-0 break-words [overflow-wrap:anywhere]">{h}</span>
               </li>
             ))}
           </ul>
@@ -118,15 +118,19 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
 
     <!-- Direct Paper Reading List -->
     <div class="glass-card p-6 space-y-4">
-      <div class="font-mono text-xs uppercase tracking-wider text-brand-amber font-semibold">Core Open-Access Reading List, Day-2 Maintenance &amp; Computation Manifold Surfaces</div>
+      <div class="font-mono text-xs uppercase tracking-wider text-brand-amber font-semibold">Core Open-Access Reading List, Lifecycle Governance Spine, Day-2 Maintenance &amp; Manifold Surfaces</div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-        <a href="https://cleanroom.openie.dev/how/#maintenance-infographic" class="p-4 rounded-lg bg-brand-emerald/[0.07] border border-brand-emerald/45 no-underline hover:border-brand-emerald transition-colors block">
-          <div class="font-display text-sm font-bold text-brand-white">Day-2 Software Lifecycle &amp; Maintenance Automation Universe (Cleanroom 0.5.0)</div>
-          <p class="font-body text-brand-slate mt-1">Addresses the 80%+ post-authoring software spend (rceforge::maintenance_universe, rcecli maintain [audit|strangler|cve|heal], /api/studio/maintain/*, MCP ?power=maintenance): (1) Strangler-Fig Legacy Modernizer &amp; Cutover Certifier (COBOL/PL/SQL/ANSI C89/Python &rarr; 855 Linguist languages, StrictLegacyParity vs HardenLatentHazards, 100% Shadow-Canary valid-domain parity, SHA-256 Cutover Certificates), (2) Reachability-Aware CVE Surgeon with 0 breaking bumps (DbspGraph + Form guards cutting ~75&ndash;85% noise, OpenVEX v0.2, CycloneDX 1.6, SLSA v1.0), (3) Closed-Loop Zeller ddmin Self-Healer (B0..B5 LatticeCell) &amp; 855-language Negative-Space/G0 Fleet Vaccines, and (4) Cross-Language De Bruijn Semantic Clone Collapse &amp; Polyglot Contract Proofs (SQL &harr; Python &harr; TS &harr; Rust) at 30.4 &micro;J INA3221 FinOps ROI.</p>
+        <a href="https://cleanroom.openie.dev/how/#governance-infographic" class="p-4 rounded-lg bg-brand-cyan/[0.07] border border-brand-cyan/45 no-underline hover:border-brand-cyan transition-colors block min-w-0">
+          <div class="font-display text-sm font-bold text-brand-white">Software &amp; Physical-AI Lifecycle Governance Spine (Cleanroom &amp; RCEdit 0.5.0)</div>
+          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">Outer three governance rings (rceforge::ci_ingestor_hil, rcecli ci-gate | repo-ingest | hil-ota, /api/studio/ci-fleet/*, MCP ?power=ci|hil, drop-in rcedit-plugins/github-action/ + rcedit-plugins/gitlab/): (1) Zero-Config 5-Gate CI / PR Gatekeeper across 3-Gate Replay + EARS invariants, Zero-Prompt SWE-sweep, OpenVEX/SLSA reachability, Polyglot Producer&rarr;Consumer Contract Subtyping &amp; 4-ISA Picojoule Budgets (0-Byte De Bruijn rename skip on pure refactors!), emitting OASIS SARIF 2.1.0, GitLab Code Quality &amp; Markdown Merge Cards; (2) Real-World Repository Ingestor &amp; 100-PR Crystallization ROI Observatory across 855 active GitHub Linguist languages (16 syntax archetypes, &gt;94% token &amp; 30.4 &micro;J INA3221 joule savings per 100 PRs); and (3) Physical-AI &amp; HIL Fleet OTA Certifier (Rust + MISRA-style C + ARM64/RISC-V ELF64/Wasm32 + Lore FastCDC capsules, 1,000-tick contact twin, ISO/TS 15066 force limits, Rate-Monotonic WCET 0 missed deadlines, and EU Machinery Regulation 2023/1230 20 Jan 2027 technical files with explicit honest open-edge declarations).</p>
         </a>
-        <a href="https://cleanroom.openie.dev/workbench/" class="p-4 rounded-lg bg-brand-emerald/[0.05] border border-brand-emerald/35 no-underline hover:border-brand-emerald transition-colors block">
-          <div class="font-display text-sm font-bold text-brand-white">RCEdit Studio 0.5.0 (1:1 &amp; Day-2 Workbench) &amp; Cleanroom (cleanroom.openie.dev)</div>
-          <p class="font-body text-brand-slate mt-1">Interactive 1:1 canonical Form and Day-2 Maintenance workbench: run Strangler-Fig modernizations, 0-bump CVE surgery, Zeller ddmin crash shrinking &amp; 855-language Fleet Vaccines, inspect Unknown / Intent / Complexity-Status boundaries, and audit CalibratedInstrument / OnChipCounter / Estimator joule receipts.</p>
+        <a href="https://cleanroom.openie.dev/how/#maintenance-infographic" class="p-4 rounded-lg bg-brand-emerald/[0.07] border border-brand-emerald/45 no-underline hover:border-brand-emerald transition-colors block min-w-0">
+          <div class="font-display text-sm font-bold text-brand-white">Day-2 Software Lifecycle &amp; Maintenance Automation Universe (Cleanroom 0.5.0)</div>
+          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">Addresses the 80%+ post-authoring software spend (rceforge::maintenance_universe, rcecli maintain [audit|strangler|cve|heal], /api/studio/maintain/*, MCP ?power=maintenance): (1) Strangler-Fig Legacy Modernizer &amp; Cutover Certifier (COBOL/PL/SQL/ANSI C89/Python &rarr; 855 Linguist languages, StrictLegacyParity vs HardenLatentHazards, 100% Shadow-Canary valid-domain parity, SHA-256 Cutover Certificates), (2) Reachability-Aware CVE Surgeon with 0 breaking bumps (DbspGraph + Form guards cutting ~75&ndash;85% noise, OpenVEX v0.2, CycloneDX 1.6, SLSA v1.0), (3) Closed-Loop Zeller ddmin Self-Healer (B0..B5 LatticeCell) &amp; 855-language Negative-Space/G0 Fleet Vaccines, and (4) Cross-Language De Bruijn Semantic Clone Collapse &amp; Polyglot Contract Proofs (SQL &harr; Python &harr; TS &harr; Rust) at 30.4 &micro;J INA3221 FinOps ROI.</p>
+        </a>
+        <a href="https://cleanroom.openie.dev/workbench/" class="p-4 rounded-lg bg-brand-emerald/[0.05] border border-brand-emerald/35 no-underline hover:border-brand-emerald transition-colors block min-w-0">
+          <div class="font-display text-sm font-bold text-brand-white">RCEdit Studio 0.5.0 (1:1, CI, Repo ROI, HIL OTA &amp; Day-2 Workbench)</div>
+          <p class="font-body text-brand-slate mt-1">Interactive 1:1 canonical Form, CI/HIL Governance Spine, and Day-2 Maintenance workbench: run 5-Gate PR SARIF checks, 855-language repo ingestion &amp; 100-PR ROI, Physical-AI HIL OTA certification, Strangler-Fig modernizations, 0-bump CVE surgery, and Zeller ddmin Fleet Vaccines with receipted joule telemetry.</p>
         </a>
         <a href="https://research.openie.dev/constellation/" class="p-4 rounded-lg bg-brand-cyan/[0.06] border border-brand-cyan/35 no-underline hover:border-brand-cyan transition-colors block">
           <div class="font-display text-sm font-bold text-brand-white">The Living Constellation: 3-Axis Computation Manifold (Constellation = Form)</div>
@@ -174,6 +178,9 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
         <div class="flex flex-wrap items-center gap-2 font-mono text-[11px]">
           <a href="https://cleanroom.openie.dev/workbench/" class="px-2.5 py-1 rounded border border-brand-emerald/45 bg-brand-emerald/15 text-brand-emerald font-semibold no-underline hover:bg-brand-emerald/25 transition-colors">
             RCEdit Studio 0.5.0 &nearr;
+          </a>
+          <a href="https://cleanroom.openie.dev/how/#governance-infographic" class="px-2.5 py-1 rounded border border-brand-cyan/45 bg-brand-cyan/15 text-brand-cyan font-semibold no-underline hover:bg-brand-cyan/25 transition-colors">
+            Governance Spine Infographic &nearr;
           </a>
           <a href="https://cleanroom.openie.dev/how/#maintenance-infographic" class="px-2.5 py-1 rounded border border-brand-emerald/45 bg-brand-emerald/15 text-brand-emerald font-semibold no-underline hover:bg-brand-emerald/25 transition-colors">
             Day-2 Maintenance Infographic &nearr;
@@ -257,8 +264,8 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
     </h2>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
       {SISTER_REFERENCES.map((s) => (
-        <div class="glass-card p-5 flex flex-col justify-between space-y-4">
-          <div class="space-y-2">
+        <div class="glass-card p-5 flex flex-col justify-between space-y-4 min-w-0">
+          <div class="space-y-2 min-w-0">
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-[10.5px] px-2 py-0.5 rounded border border-brand-cyan/35 bg-brand-cyan/10 text-brand-cyan font-semibold">
                 {s.rungCoord}
@@ -273,10 +280,10 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
                 Mirror: {s.altDomain} &nearr;
               </a>
             )}
-            <div class="reg-scientist font-mono text-[11px] text-brand-cyan bg-brand-dark/55 px-2.5 py-1.5 rounded border border-brand-border">
+            <div class="reg-scientist font-mono text-[11px] text-brand-cyan bg-brand-dark/55 px-2.5 py-1.5 rounded border border-brand-border break-words [overflow-wrap:anywhere]">
               {s.formalSignature}
             </div>
-            <p class="font-body text-xs text-brand-slate leading-relaxed">{s.summary}</p>
+            <p class="font-body text-xs text-brand-slate leading-relaxed break-words [overflow-wrap:anywhere]">{s.summary}</p>
           </div>
           <div class="pt-3 border-t border-brand-border flex items-center justify-between text-[11px] font-mono">
             <a href={s.tvUrl} class="text-brand-amber no-underline hover:underline">&#9654; Watch Explainer</a>

@@ -26,6 +26,12 @@
           &#9638; RCEdit Studio 0.5
         </a>
         <a
+          href="https://cleanroom.openie.dev/how/#governance-infographic"
+          class="text-brand-emerald no-underline hover:underline tracking-normal normal-case"
+        >
+          &#11041; Governance Spine
+        </a>
+        <a
           href="https://cleanroom.openie.dev/how/#maintenance-infographic"
           class="text-brand-emerald no-underline hover:underline tracking-normal normal-case"
         >
@@ -199,7 +205,7 @@
               Depth 2 &middot; Visual &amp; Hands-On
             </span>
             <span class="font-body text-xs text-brand-slate ml-3 hidden sm:inline">
-              Planetary Well (1,315), Day-2 Maintenance &amp; RCEdit 0.5.0, Living Constellation (855/855), 160 Films &amp; 20 Broadcasts
+              Planetary Well (1,315), Governance Spine &amp; Day-2 (0.5.0), Constellation (855/855), 160 Films &amp; 20 Broadcasts
             </span>
           </div>
           <span class="gw-chevron font-mono text-xs text-brand-cyan transition-transform shrink-0" aria-hidden="true">&#9662;</span>
@@ -213,6 +219,16 @@
             <div class="font-display text-base font-bold text-brand-white mt-1.5">Planetary Digital Well (1,315) &rarr;</div>
             <p class="font-body text-xs text-brand-slate mt-2 leading-relaxed m-0">
               Explore 1,315 codified tools, 855/855 active Linguist closure &amp; 270 measured grammars, and Scholar &times; JouleDB PPD receipts.
+            </p>
+          </a>
+          <a
+            href="https://cleanroom.openie.dev/how/#governance-infographic"
+            class="p-5 rounded-xl border border-brand-emerald/45 bg-brand-dark/40 no-underline hover:border-brand-emerald transition-colors block min-w-0"
+          >
+            <div class="font-mono text-[10px] text-brand-emerald uppercase tracking-wider">Cleanroom 0.5.0 &middot; CI, ROI &amp; HIL OTA</div>
+            <div class="font-display text-base font-bold text-brand-white mt-1.5">Governance Spine Infographic &nearr;</div>
+            <p class="font-body text-xs text-brand-slate mt-2 leading-relaxed m-0">
+              Outer 3 rings: Zero-Config 5-Gate PR <code class="code-chip">SARIF 2.1.0</code> (<code class="code-chip">0-Byte</code> De Bruijn rename skip), 100-PR real-repo ROI (<code class="code-chip">&gt;94%</code> token &amp; <code class="code-chip">30.4 &micro;J</code> savings), and <code class="code-chip">ISO/TS 15066</code> + <code class="code-chip">EU 2023/1230</code> HIL Fleet OTA.
             </p>
           </a>
           <a
@@ -232,7 +248,7 @@
             <div class="font-mono text-[10px] text-brand-emerald uppercase tracking-wider">Full-Screen 1:1 Workbench &middot; 0.5.0</div>
             <div class="font-display text-base font-bold text-brand-white mt-1.5">RCEdit Studio &nearr;</div>
             <p class="font-body text-xs text-brand-slate mt-2 leading-relaxed m-0">
-              Run Day-2 maintenance suites (<code class="code-chip">audit | strangler | cve | heal</code>), lift canonical RCE Form, and trace cross-fabric Impedance joules live.
+              Run 5-Gate CI, repo ingest &amp; HIL OTA (<code class="code-chip">ci-gate | repo-ingest | hil-ota</code>), Day-2 suites (<code class="code-chip">audit | strangler | cve | heal</code>), and Impedance joules live.
             </p>
           </a>
           <a
@@ -278,7 +294,7 @@
               Depth 3 &middot; Builder &amp; Evidence
             </span>
             <span class="font-body text-xs text-brand-slate ml-3 hidden sm:inline">
-              Day-2 Maintenance Universe (0.5.0) &middot; Constellation = Form &middot; 10 Kits &middot; LUT-Adapt v3.7 &middot; PPD Receipts
+              Governance Spine &amp; Day-2 Universe (0.5.0) &middot; Constellation = Form &middot; 10 Kits &middot; LUT-Adapt v3.7
             </span>
           </div>
           <span class="gw-chevron font-mono text-xs text-brand-cyan transition-transform shrink-0" aria-hidden="true">&#9662;</span>
@@ -291,6 +307,43 @@
             <span class="font-mono text-[11px] text-brand-cyan break-words">
               measured_j &perp; reported_j &perp; est_j &perp; unmetered
             </span>
+          </div>
+
+          <!-- Software & Physical-AI Lifecycle Governance Spine (Cleanroom & RCEdit Studio 0.5.0 Outer Three Rings) -->
+          <div class="p-5 rounded-xl border border-brand-cyan/45 bg-brand-cyan/[0.04] space-y-3.5 min-w-0">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="font-mono text-[10.5px] uppercase tracking-wider text-brand-cyan font-bold">
+                Cleanroom &amp; RCEdit Studio 0.5.0 &middot; Software &amp; Physical-AI Lifecycle Governance Spine
+              </div>
+              <div class="font-mono text-[10.5px] text-brand-slate break-words [overflow-wrap:anywhere]">
+                rceforge::ci_ingestor_hil &middot; rcecli ci-gate | repo-ingest | hil-ota &middot; /api/studio/ci-fleet/* &middot; MCP ?power=ci|hil
+              </div>
+            </div>
+            <p class="font-body text-xs text-brand-light leading-relaxed m-0 break-words">
+              Ships the outer three governance rings with drop-in GitHub Action (<code class="code-chip [overflow-wrap:anywhere]">rcedit-plugins/github-action/</code>), GitLab CI template (<code class="code-chip [overflow-wrap:anywhere]">rcedit-plugins/gitlab/</code>), and live Studio controls:
+            </p>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 text-xs font-body text-brand-slate">
+              <div class="p-3.5 rounded-lg border border-brand-border bg-brand-dark/55 min-w-0">
+                <strong class="text-brand-white font-mono text-[10.5px] uppercase block mb-1">1. Zero-Config 5-Gate CI / PR Gatekeeper &amp; SARIF 2.1.0</strong>
+                Evaluates every PR/commit diff on an ephemeral workspace copy across 3-Gate Replay + EARS invariants, Zero-Prompt <code class="code-chip">SWE-sweep</code>, <code class="code-chip">OpenVEX</code>/<code class="code-chip">SLSA</code> reachability, Polyglot Producer&rarr;Consumer Contract Subtyping, and 4-ISA Picojoule Budgets (<code class="code-chip">0-Byte</code> De Bruijn rename skip on pure refactors!), emitting OASIS <code class="code-chip">SARIF 2.1.0</code> for GitHub Code Scanning, GitLab Code Quality, and Markdown Merge Cards.
+              </div>
+              <div class="p-3.5 rounded-lg border border-brand-border bg-brand-dark/55 min-w-0">
+                <strong class="text-brand-white font-mono text-[10.5px] uppercase block mb-1">2. Real-World Repo Ingestor &amp; 100-PR ROI Observatory</strong>
+                Walks real polyglot repositories across <code class="code-chip">855</code> active GitHub Linguist languages (<code class="code-chip">16</code> syntax archetypes), computing canonical <code class="code-chip">Form</code> + AST skeleton digests, cross-file clone clusters, and longitudinal <code class="code-chip">&gt;94%</code> token &amp; <code class="code-chip">INA3221</code> (<code class="code-chip">30.4 &micro;J</code>) joule savings per <code class="code-chip">100</code> PRs.
+              </div>
+              <div class="p-3.5 rounded-lg border border-brand-border bg-brand-dark/55 min-w-0">
+                <strong class="text-brand-white font-mono text-[10.5px] uppercase block mb-1">3. Physical-AI &amp; HIL Fleet OTA Certifier</strong>
+                Certifies robotics/embedded controller <code class="code-chip">Form</code>s (<code class="code-chip">Rust</code> + <code class="code-chip">MISRA-style C</code> + <code class="code-chip">ARM64</code>/<code class="code-chip">RISC-V ELF64</code>/<code class="code-chip">Wasm32</code>) bundled with <code class="code-chip">Lore</code> <code class="code-chip">FastCDC</code> binary scene/mesh capsules against a <code class="code-chip">1,000</code>-tick compliant contact twin, <strong class="text-brand-white">ISO/TS 15066</strong> collaborative force limits, <strong class="text-brand-white">Rate-Monotonic WCET</strong> (<code class="code-chip">0</code> missed deadlines), and <strong class="text-brand-white">EU Machinery Regulation 2023/1230</strong> (<code class="code-chip">20 Jan 2027</code>) technical files with explicit honest open-edge declarations.
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 pt-1 font-mono text-[11px]">
+              <a href="https://cleanroom.openie.dev/workbench/" class="px-3 py-1.5 rounded-lg bg-brand-cyan text-brand-dark font-semibold no-underline hover:bg-brand-emerald transition-colors">
+                Open CI, ROI &amp; HIL Workbench (RCEdit 0.5.0) &nearr;
+              </a>
+              <a href="https://cleanroom.openie.dev/how/#governance-infographic" class="px-3 py-1.5 rounded-lg border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan font-semibold no-underline hover:bg-brand-cyan/20 transition-colors">
+                Governance Spine Infographic &nearr;
+              </a>
+            </div>
           </div>
 
           <!-- Day-2 Software Lifecycle & Maintenance Automation Universe (Cleanroom & RCEdit Studio 0.5.0) -->

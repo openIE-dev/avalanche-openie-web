@@ -27,17 +27,17 @@ export const LEARNING_MODALITIES: OpenLearningModality[] = [
   },
   {
     kind: '02 · Interactive Labs & Observatories',
-    title: 'Living Figures, Day-2 Maintenance & Tutorials',
+    title: 'Governance Spine, Day-2 & Living Labs',
     url: 'https://cleanroom.openie.dev/workbench/',
     accent: 'amber',
-    scope: 'RCEdit 0.5.0 · Constellation · 14 Labs',
-    subtitle: 'Cleanroom & RCEdit 0.5.0 Day-2 Maintenance Universe, 3-Axis Living Constellation (855/855 Linguist) & 14 interactive labs',
+    scope: 'RCEdit 0.5.0 · CI/HIL · Day-2 · 14 Labs',
+    subtitle: 'Cleanroom & RCEdit 0.5.0 Governance Spine (CI, Repo ROI, HIL OTA), Day-2 Maintenance Universe, 3-Axis Constellation & 14 labs',
     description:
-      'Step into Cleanroom & RCEdit Studio 0.5.0 (rceforge::maintenance_universe, rcecli maintain [audit|strangler|cve|heal], /api/studio/maintain/*, MCP ?power=maintenance) addressing the 80%+ post-authoring software engineering spend across Strangler-Fig legacy cutovers, 0-bump CVE surgery, Zeller ddmin 855-language Fleet Vaccines, and polyglot clone collapse—alongside the 3-Axis Computation Manifold (855/855 GitHub Linguist closure, 270 measured grammars, 52 AI-native languages) and 14 guided browser labs.',
+      'Step into Cleanroom & RCEdit Studio 0.5.0 across both the outer Software & Physical-AI Lifecycle Governance Spine (rceforge::ci_ingestor_hil, rcecli ci-gate | repo-ingest | hil-ota, /api/studio/ci-fleet/*, MCP ?power=ci|hil, rcedit-plugins/github-action/ & gitlab/) and the Day-2 Maintenance Universe (rceforge::maintenance_universe, rcecli maintain [audit|strangler|cve|heal], /api/studio/maintain/*, MCP ?power=maintenance)—alongside the 3-Axis Computation Manifold (855/855 GitHub Linguist closure, 270 measured grammars, 52 AI-native languages) and 14 guided browser labs.',
     highlights: [
+      'Software & Physical-AI Lifecycle Governance Spine (0.5.0): cleanroom.openie.dev/how/#governance-infographic & cleanroom.openie.dev/workbench/ — (1) Zero-Config 5-Gate CI / PR Gatekeeper + OASIS SARIF 2.1.0, GitLab Code Quality & 0-Byte De Bruijn rename skip, (2) 855-language Real-Repo Ingestor & 100-PR Crystallization ROI (>94% token & 30.4 µJ INA3221 savings), (3) Physical-AI HIL Fleet OTA Certifier (Rust + MISRA-style C + ARM64/RISC-V ELF64/Wasm32 + Lore FastCDC capsules, 1,000-tick contact twin, ISO/TS 15066, Rate-Monotonic WCET 0 missed deadlines & EU 2023/1230 technical files with honest open-edge declarations)',
       'Day-2 Maintenance Automation Universe (0.5.0): cleanroom.openie.dev/how/#maintenance-infographic & cleanroom.openie.dev/workbench/ — (1) Strangler-Fig COBOL/PL/SQL/C89/Python → 855 languages (100% Shadow-Canary parity + SHA-256 Cutover Certificates), (2) 0-bump DbspGraph CVE Surgeon (~75–85% noise cut + OpenVEX v0.2 / CycloneDX 1.6 / SLSA v1.0), (3) Zeller ddmin B0..B5 LatticeCell Self-Healer & 855-language Negative-Space/G0 Fleet Vaccines, (4) De Bruijn polyglot clone collapse (SQL ↔ Python ↔ TS ↔ Rust) & 30.4 µJ INA3221 FinOps ROI',
-      '3-Axis Living Constellation (/constellation/): Constellation = Form across 855/855 active Linguist closure, 270 measured grammars, 52 AI-native languages, Iterate (CTrees) + Allocate (Haynes 4-category escape coeffects) & 3 Perimeter Constructs (Unknown, Intent, Complexity-Status · Landauer/PRL-2026 & QMA)',
-      'Living Observatory & 14 Guided Labs: /living/compiled-agency/ (KV260 INA260 & Jetson Thor INA3221 measured_j @ 6a22dee) + /tutorials/ (Labs 01–14)',
+      '3-Axis Living Constellation (/constellation/) & 14 Guided Labs (/tutorials/): Constellation = Form across 855/855 active Linguist closure, 270 measured grammars, 52 AI-native languages, Iterate (CTrees) + Allocate (Haynes escape coeffects), 3 Perimeter Constructs (Unknown, Intent, Complexity-Status · Landauer/PRL-2026 & QMA), plus /living/compiled-agency/ (@ 6a22dee)',
     ],
   },
   {
@@ -85,7 +85,7 @@ export const SISTER_REFERENCES: SisterReferenceItem[] = [
     phase: 2,
     topicArea: 'Monographs, Manifold & Proofs',
     formalSignature: '[E] · [T] · [M] · CalibratedInstrument / OnChipCounter / Estimator',
-    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Cleanroom & RCEdit Studio 0.5.0 Day-2 Maintenance Universe (cleanroom.openie.dev/how/#maintenance-infographic & /workbench/: Strangler-Fig cutovers, 0-bump CVE Surgeon, ddmin 855-language Fleet Vaccines, polyglot clone collapse), 3-Axis Living Constellation (/constellation/: 855/855 Linguist closure, 270 measured grammars, 52 AI-native languages), Automation Pipelines (/automation-pipelines/), Lean 4.36.0 proof audits, 14 labs, 32 TV studies (160 films), 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
+    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Cleanroom & RCEdit Studio 0.5.0 Lifecycle Governance Spine (cleanroom.openie.dev/how/#governance-infographic & /workbench/: 5-Gate PR SARIF 2.1.0 & 0-Byte De Bruijn rename skip, 855-language Real-Repo 100-PR ROI, Physical-AI HIL Fleet OTA ISO/TS 15066 & EU 2023/1230) + Day-2 Maintenance Universe (#maintenance-infographic: Strangler-Fig cutovers, 0-bump CVE Surgeon, ddmin 855-language Fleet Vaccines, polyglot clone collapse), 3-Axis Living Constellation (/constellation/: 855/855 Linguist closure, 270 measured grammars, 52 AI-native languages), Automation Pipelines (/automation-pipelines/), Lean 4.36.0 proof audits, 14 labs, 32 TV studies (160 films), 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
     tvUrl: 'https://research.openie.dev/tv/?channel=avalanche',
     radioUrl: 'https://research.openie.dev/radio/?desk=avalanche',
   },
