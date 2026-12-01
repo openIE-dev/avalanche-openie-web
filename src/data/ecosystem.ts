@@ -27,17 +27,17 @@ export const LEARNING_MODALITIES: OpenLearningModality[] = [
   },
   {
     kind: '02 · Interactive Labs & Observatories',
-    title: 'Lux Design Gate, N64 Basis, 13-VCS & Labs',
+    title: 'Kepler G0, Lux Gate v0.3, N64 Basis & Labs',
     url: 'https://cleanroom.openie.dev/workbench/',
     accent: 'amber',
-    scope: 'lux-gate · N64 v0.8.0 · 13-VCS · 14 Labs',
-    subtitle: 'Lux Deterministic Design Control Plane (~309 µs/screen), N64 Basis (v0.8.0), 13-VCS Ingest, Spatial HMI & 14 labs',
+    scope: 'Kepler G0 · lux-gate v0.3 · N64 · 14 Labs',
+    subtitle: 'Kepler vs Tycho Satiation (9.17 nJ G0, 38.9M×), Lux v0.3.0 (~124 µs CDP, 190/190), N64 Basis (v0.8.0) & 14 labs',
     description:
-      'Step into the Lux Deterministic Design Control Plane (lux-design-control-plane → rceforge::design_control_plane, rcecli design, lux-gate, ?power=design MCP: 185/185 tests governing Claude Design, Google Stitch, Vercel v0, Cursor, Figma Make, Paper & Subframe), openIE-dev/universal-coding-basis (N64 v0.8.0: 12 #![forbid(unsafe_code)] crates), 13-VCS Universal Ingest, 5-View Comprehension Spatial HMI, 5-Gate SARIF 2.1.0 & HIL OTA Governance, and 14 guided browser labs.',
+      'Step into Kepler vs Tycho & Task Satiation at the Joule Floor (rceforge::kepler_satiation_fabric, $5 hold + $1/MJ Month 1–3 TCO break-even, 81.7% G0/G1 falsifier, 4.12× Open Fabric), Lux Design Control Plane v0.3.0 (lux-rendered-gate ~124 µs Headless Chrome CDP + ~309 µs static gate, 190/190 tests across 7 crates, drift-url, A2UI 1.0, Wilson/SPRT SHIP_CANDIDATE & Figma/Penpot plugins), openIE-dev/universal-coding-basis (N64 v0.8.0), 13-VCS Universal Ingest, and 14 guided browser labs.',
     highlights: [
-      'Lux Deterministic Design Control Plane (cleanroom.openie.dev/how/#design-control-plane-infographic & /workbench/): (1) Open-Spec System of Record across W3C DTCG JSON ($type/$value), Component Catalog & DESIGN.md with round-trip Figma JSON & Penpot / OpenPencil (.pen), (2) ~309 µs/screen 0-LLM gate & auto-fixer (0/50 false blocks on 100-screen multi-vendor golden set, 50/50 defective screens caught, 94.3% violations auto-fixed 350 → 20), (3) Continuous Design Drift Monitor + OASIS SARIF 2.1.0, (4) Google A2UI 1.0 Component Catalog & runtime policy (zeroArbitraryHtml: true)',
-      'N64 Minimum Basis Nucleus (v0.8.0, github.com/openIE-dev/universal-coding-basis & #n64-basis-infographic): 8×8 settled CS strata (V0..G7 = NucleusFootprint(u64) + 10,240-bit VSA hologram + 24 molecules 0xffffffffffffffff); VERIFIED_PASS across 512/512 Spec != Impl mutants, 0-token CoW SWE-sweep, OFPN VCS, #![no_std] Kepler 4 KB (72,64) SECDED LUT6 + 11,428 pJ wca.commit.v1, 3-ISA Omni, VOPR DST & 94 audited platforms',
-      'Local/GitHub 13-VCS Ingest (#universal-ingest-infographic: 100.0% SHA-256 LosslessFileCapsule + rcecli enterprise) + 5-View Spatial HMI (#comprehension-infographic) + CI/HIL Governance (#governance-infographic) + Day-2 Universe (#maintenance-infographic) + 855/855 Constellation (/constellation/) + 14 Labs (/tutorials/)',
+      'Kepler vs Tycho & Task Satiation at the Joule Floor (cleanroom.openie.dev/how/#kepler-satiation-infographic & /pricing/): "know once" vs "guess forever", ARM64/x86-64/RISC-V 270 measured grammars -> 131 constructs (11,847 of 12,117 honestly marked unmeasured via v0.1: 42 -> v0.5: 270 Grammar Growth Ledger), NBER (+240% vs +30%) / METR (+19%) / 60–80% (2–4×) collapse into G0 (9.17 nJ measured_j, 38.9M×), 6-Gear G0..G5 (0.0% G3/G4 leak, 81.7% G0/G1, 0.0% 10× delta, undo_token, Always-On Sweeps), and 128B wait-free batch-64 Open Fabric (4.12× faster, 78.9% lower energy)',
+      'Lux Design Control Plane v0.3.0 (cleanroom.openie.dev/how/#design-control-plane-infographic & /workbench/): 190/190 tests across 7 standalone crates (MIT OR Apache-2.0, 0 non-serde deps), ~124 µs Headless Chrome CDP Rendered Gate (100% CSS auto-fix) + ~309 µs static gate (0/50 false blocks, 94.3% auto-fix), lux-gate drift-url + OASIS SARIF 2.1.0, 8-task A2UI 1.0 replay, Wilson/SPRT SHIP_CANDIDATE, lux-gate mcp / init-hooks, and installable Figma & Penpot plugins',
+      'N64 Minimum Basis Nucleus v0.8.0 (github.com/openIE-dev/universal-coding-basis & #n64-basis-infographic: 512/512 mutants, 0-token CoW SWE-sweep, OFPN VCS, #![no_std] Kepler SECDED LUT6) + Local/GitHub 13-VCS Ingest (#universal-ingest-infographic: 100.0% SHA-256 LosslessFileCapsule) + 5-View Spatial HMI + CI/HIL Governance + 855/855 Constellation + 14 Labs (/tutorials/)',
     ],
   },
   {
@@ -85,7 +85,7 @@ export const SISTER_REFERENCES: SisterReferenceItem[] = [
     phase: 2,
     topicArea: 'Monographs, Manifold & Proofs',
     formalSignature: '[E] · [T] · [M] · CalibratedInstrument / OnChipCounter / Estimator',
-    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Lux Deterministic Design Control Plane (cleanroom.openie.dev/how/#design-control-plane-infographic, rceforge::design_control_plane, lux-gate: ~309 µs/screen 0-LLM gate, 0/50 false blocks, 94.3% auto-fix, W3C DTCG/Figma/.pen/DESIGN.md & Google A2UI 1.0 across Claude Design, Stitch, v0, Cursor, Figma Make, Paper & Subframe) + N64 Minimum Basis Nucleus v0.8.0 (github.com/openIE-dev/universal-coding-basis, rce @ b5afc79 & #n64-basis-infographic) + 13-VCS Universal Ingest (#universal-ingest-infographic) + 5-View Spatial HMI (#comprehension-infographic) + Lifecycle Governance Spine (#governance-infographic) + Day-2 Universe (#maintenance-infographic), 855/855 Constellation (/constellation/), Lean 4.36.0 proofs, 14 labs, 160 TV films, 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
+    summary: 'Full-text research monographs (?depth=plain guides + 32 [G0–G12] source sheets), Kepler vs Tycho & Task Satiation at the Joule Floor (cleanroom.openie.dev/how/#kepler-satiation-infographic & cleanroom.openie.dev/pricing/, rceforge::kepler_satiation_fabric: G0 9.17 nJ measured_j 38.9M× vs cold token proposal, $5 hold + $1/MJ Month 1–3 break-even, 81.7% G0/G1 & 0.0% 10× corpus falsifiers, 11,847 of 12,117 unmeasured Grammar Growth Ledger, 4.12× Open Fabric) + Lux Design Control Plane v0.3.0 (#design-control-plane-infographic, lux-rendered-gate ~124 µs Chrome CDP 100% CSS auto-fix + ~309 µs static gate, 190/190 tests across 7 crates, drift-url, A2UI 1.0, Wilson/SPRT SHIP_CANDIDATE & Figma/Penpot plugins) + N64 Minimum Basis v0.8.0 (github.com/openIE-dev/universal-coding-basis) + 13-VCS Ingest + Spatial HMI + Governance Spine + 855/855 Constellation (/constellation/), Lean 4.36.0 proofs, 14 labs, 160 TV films, 20 Radio broadcasts, and 10 Apache-2.0 Kits.',
     tvUrl: 'https://research.openie.dev/tv/?channel=avalanche',
     radioUrl: 'https://research.openie.dev/radio/?desk=avalanche',
   },
