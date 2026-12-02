@@ -56,9 +56,9 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
 
       <g transform="translate(34, 162)">
         <rect width="290" height="82" rx="8" fill="var(--svg-panel)" stroke="rgba(245,158,11,0.4)" stroke-width="1.2" />
-        <text x="16" y="24" font-family="JetBrains Mono, monospace" font-size="10" fill="#F5B70B">KEPLER G0, UCB v1.0 &amp; WGSL</text>
+        <text x="16" y="24" font-family="JetBrains Mono, monospace" font-size="10" fill="#F5B70B">KEPLER G0, UCB v1.2 &amp; LSP</text>
         <text x="16" y="45" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="var(--svg-text)">/constellation/ &amp; Cleanroom</text>
-        <text x="16" y="65" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--svg-muted)">FormJEPA 5.71&times; &middot; UCB v1.0 &middot; Lux v0.3</text>
+        <text x="16" y="65" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--svg-muted)">FormJEPA 5.71&times; &middot; UCB v1.2 &middot; Lux v0.3</text>
       </g>
 
       <!-- Right: TV/Radio & Sister References -->
@@ -66,7 +66,7 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
         <rect width="290" height="82" rx="8" fill="var(--svg-panel)" stroke="rgba(245,158,11,0.4)" stroke-width="1.2" />
         <text x="16" y="24" font-family="JetBrains Mono, monospace" font-size="10" fill="#F59E0B">AUDIOVISUAL EXPLAINERS</text>
         <text x="16" y="45" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="var(--svg-text)">Research TV &amp; Research Radio</text>
-        <text x="16" y="65" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--svg-muted)">40 studies (200 films) &amp; 25 Radio eps</text>
+        <text x="16" y="65" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--svg-muted)">40 studies (200 films) &amp; 26 Radio eps</text>
       </g>
 
       <g transform="translate(736, 162)">
@@ -118,11 +118,11 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
 
     <!-- Direct Paper Reading List -->
     <div class="glass-card p-6 space-y-4">
-      <div class="font-mono text-xs uppercase tracking-wider text-brand-amber font-semibold">Core Open-Access Reading List, Priority-9 FormJEPA measured_j, Lux Control Plane v0.3.0, UCB v1.0.0 (@ ca77ed8 · ucb-hourglass + WebGPU WGSL), Horizon H64 &amp; SkyWater 130nm GDSII</div>
+      <div class="font-mono text-xs uppercase tracking-wider text-brand-amber font-semibold">Core Open-Access Reading List, Priority-9 FormJEPA measured_j, Lux Control Plane v0.3.0, UCB v1.2.0 (@ 478b769 · 17 Crates, 286 Grammars &amp; Sub-16 ms LSP), Horizon H65 &amp; 46,918-MOSFET SPICE</div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
         <a href="https://cleanroom.openie.dev/how/#kepler-satiation-infographic" class="p-4 rounded-lg bg-brand-amber/[0.09] border border-brand-amber/55 no-underline hover:border-brand-amber transition-colors block min-w-0">
           <div class="font-display text-sm font-bold text-brand-white">Kepler vs Tycho &amp; Priority-9 FormJEPA Fabric-Schedule Benchmark (measured_j)</div>
-          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">&ldquo;We are not building a denser Tycho observation table. We are isolating the Kepler functional Form &mdash; they sell the cost of guessing forever; we sell the cost of knowing once.&rdquo; Lowers 270 measured grammars into 131 constructs across 5 native targets (ARM64, x86-64, RV64IM, Wasm32, WebGPU WGSL). On Jetson AGX Thor TI INA238, Admit_fabric(&sigma;) rejected 4/4 higher-scoring invalid schedules (0 false admissions) and crystallized a 16 KiB L1D-fused CommutingPar schedule achieving 5.83&times; faster &amp; 5.71&times; lower measured_j vs LLM mutex/channel (69.75 J &rarr; 12.23 J) and 1.14&times; faster &amp; 1.15&times; lower measured_j vs hand-tuned 2-pass sharded (14.09 J &rarr; 12.23 J) (4c2f11a0&hellip; bit-exact on M3 Ultra).</p>
+          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">&ldquo;We are not building a denser Tycho observation table. We are isolating the Kepler functional Form &mdash; they sell the cost of guessing forever; we sell the cost of knowing once.&rdquo; Lowers 286 measured grammars into 131 constructs across 5 native targets (ARM64, x86-64, RV64IM, Wasm32, WebGPU WGSL). On Jetson AGX Thor TI INA238, Admit_fabric(&sigma;) rejected 4/4 higher-scoring invalid schedules (0 false admissions) and crystallized a 16 KiB L1D-fused CommutingPar schedule achieving 5.83&times; faster &amp; 5.71&times; lower measured_j vs LLM mutex/channel (69.75 J &rarr; 12.23 J) and 1.14&times; faster &amp; 1.15&times; lower measured_j vs hand-tuned 2-pass sharded (14.09 J &rarr; 12.23 J) (4c2f11a0&hellip; bit-exact on M3 Ultra).</p>
         </a>
         <a href="https://cleanroom.openie.dev/pricing/" class="p-4 rounded-lg bg-brand-emerald/[0.08] border border-brand-emerald/50 no-underline hover:border-brand-emerald transition-colors block min-w-0">
           <div class="font-display text-sm font-bold text-brand-white">Interactive Customer TCO Break-Even Calculator ($5 Hold + $1/MJ &middot; Month 1&ndash;3 Break-Even)</div>
@@ -133,12 +133,12 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
           <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">190/190 passing tests across 7 standalone crates (MIT OR Apache-2.0, 0 non-serde deps: lux-a11y, lux-figma, lux-design-system-extractor, lux-design-verify, lux-control-plane, lux-rendered-gate &amp; CLI/MCP) governing UI from Claude Design, Google Stitch, Vercel v0, Cursor, Figma Make, Paper &amp; Subframe: (1) Open-Spec System of Record (W3C DTCG JSON, Component Catalog &amp; DESIGN.md + round-trip Figma JSON &amp; Penpot .pen + installable Figma &amp; Penpot plugins); (2) Headless Chrome CDP Rendered DOM &amp; Computed-Style Gate (~124 &micro;s evaluation across 4px grid, modular type scale, viewport overflow, effective sRGB contrast, &ge; 44&times;44px / 48px targets, :focus-visible rings, 100% CSS auto-fix) + ~309 &micro;s static gate (0/50 false blocks, 94.3% auto-fix 350 &rarr; 20); (3) Public Repo/Webpage URL Drift Scanner (lux-gate drift-url + OASIS SARIF 2.1.0), zero-bloat JSON-RPC 2.0 Stdio MCP (lux-gate mcp) &amp; hooks (lux-gate init-hooks); and (4) 8-Task A2UI 1.0 Regression Replay &amp; Deterministic Wilson/SPRT Variant Outcome Evaluator (SHIP_CANDIDATE).</p>
         </a>
         <a href="https://cleanroom.openie.dev/how/#n64-basis-infographic" class="p-4 rounded-lg bg-brand-amber/[0.08] border border-brand-amber/50 no-underline hover:border-brand-amber transition-colors block min-w-0">
-          <div class="font-display text-sm font-bold text-brand-white">Universal Coding Basis v1.0.0 (@ ca77ed8 &middot; ucb-hourglass + WebGPU WGSL + 400/400 Spec v1)</div>
-          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">ucb-hourglass closes all 4 open GAP classes in failure-classes.csv: EXTRACT (6/6 zero-axiom Lean 4.36.0 kernels), GPUREAL (4,352-bit Kulisch + 5th native WebGPU WGSL target 80/80 vectors), FFI (11-ISA + FfiSliceCap), and PARTITION (48-cut Cinder 0-torn-commit), reaching 400/400 cleanroom/spec v1 canonical float parity alongside 512/512 Spec != Impl mutant kills, JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP), and Scholar v84 (69 MCP, 13 v0.58.0 SDKs).</p>
+          <div class="font-display text-sm font-bold text-brand-white">Universal Coding Basis v1.2.0 (@ 478b769 &middot; 17 Crates, 286 Grammars, Lean N=64 MDL Proof &amp; Sub-16 ms LSP)</div>
+          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">17 #![no_std] #![forbid(unsafe_code)] crates adding ucb-cospan v1.1.0 SI linker, Vest wire combinators, WIT linear handles, JouleContract v0.8.0 &amp; ucb-fabric v1.2.0 R1&ndash;R5; 286 measured grammars; zero-axiom Lean OpenIE.BasisOptimality N=64 (17,920-bit) MDL proof + Kani; HierFormJepa Q16.16 airlock; sub-16 ms LSP; Proposition E4 (3/384 = 0.78%); 400/400 cleanroom/spec v1 float parity; JouleDB v0.36.0 (35-format CAS, 1.52s TPC-H SF=10, 20.9k TPS, 116 MCP); and Commons Scholar v86 (69 MCP, 13 v0.60.0 SDKs).</p>
         </a>
-        <a href="https://blog.openie.dev/posts/sky130-wafer-gdsii-h64-ucb-v1-hourglass-and-formjepa-fabric-schedules/" class="p-4 rounded-lg bg-brand-cyan/[0.07] border border-brand-cyan/45 no-underline hover:border-brand-cyan transition-colors block min-w-0">
-          <div class="font-display text-sm font-bold text-brand-white break-words [overflow-wrap:anywhere]">Chronicle #65: Phase-7 SkyWater 130nm GDSII, Horizon H64 41-PD seL4 &amp; Wave-11 Synthesis</div>
-          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">Synthesizes SkyWater 130nm GDSII physical layout (4.95 MB, DRC=0/LVS=0, 226.75 pJ/vec est_j) + Dual-FPGA (Artix-7 177.71 MHz &amp; iCE40 133.51 MHz) + 2^32 SMT + Titans 100%-accept speculative decode (2.76&times; faster / 2.62&times; lower measured_j), Quad-Stack Horizon H64 (41-PD + 3-VM seL4, 26 zero-RW gates, 720/720 cold boots, QCM6490 multi-graph QnnContext 2.07&times; + Wave-128, Alif E7 0 ns PPS0, Slot P, 111/155 Lean theorems), UCB v1.0.0, and Priority-9 FormJEPA.</p>
+        <a href="https://blog.openie.dev/posts/post-layout-46918-mosfet-spice-5-vendor-quorum-h65-and-ucb-v1-2/" class="p-4 rounded-lg bg-brand-cyan/[0.07] border border-brand-cyan/45 no-underline hover:border-brand-cyan transition-colors block min-w-0">
+          <div class="font-display text-sm font-bold text-brand-white break-words [overflow-wrap:anywhere]">Chronicle #66: Post-Layout 46,918-MOSFET SPICE, 5-Vendor Quorum, Horizon H65 &amp; UCB v1.2.0</div>
+          <p class="font-body text-brand-slate mt-1 break-words [overflow-wrap:anywhere]">Synthesizes Liquid Silicon Phases 8 &amp; 9 post-layout 46,918-MOSFET SkyWater 130nm GDSII + OpenRCX SPEF ngspice 47 sign-off (498eb273&hellip;, 43 pJ/vec) + 5-vendor BFT quorum (Intel Xeon + Vega 64) + 1-bit Bonsai-1.7B (4,999.8&times; lower measured_j) + 2^64 .wasm QF_BV + SynSense Xylo SNN + 20 Lean &amp; 6 Kani proofs, Quad-Stack Horizon H65 (43-PD 3.81 MiB seL4, 28 zero-RW gates, 744/744 cold boots, DMA-BUF QnnMem 2.09&times; + Adreno SubgroupBallot, Alif E7 10-stage Vela + DWMAC4 TSN, 14-way Slot Q, 115/189 WaiosProofs Lean theorems), and UCB v1.2.0.</p>
         </a>
         <a href="https://cleanroom.openie.dev/how/#universal-ingest-infographic" class="p-4 rounded-lg bg-brand-emerald/[0.08] border border-brand-emerald/45 no-underline hover:border-brand-emerald transition-colors block min-w-0">
           <div class="font-display text-sm font-bold text-brand-white">Universal 13-VCS Ingest, 100.0% Any-File Capsule &amp; Enterprise Factory (Cleanroom &amp; RCEdit 0.5.0)</div>
@@ -201,7 +201,7 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
       <!-- Direct Deep-Links to Interactive Labs, TV & Radio -->
       <div class="pt-3 border-t border-brand-border flex flex-wrap items-center justify-between gap-3">
         <span class="font-mono text-[11px] text-brand-gray">
-          Featured across 18 Interactive Labs, 40 TV Studies (200 films), 25 Radio Broadcasts &amp; 18 Replication Kits:
+          Featured across 19 Interactive Labs, 40 TV Studies (200 films), 26 Radio Broadcasts &amp; 20 Replication Kits:
         </span>
         <div class="flex flex-wrap items-center gap-2 font-mono text-[11px]">
           <a href="https://cleanroom.openie.dev/workbench/" class="px-2.5 py-1 rounded border border-brand-emerald/45 bg-brand-emerald/15 text-brand-emerald font-semibold no-underline hover:bg-brand-emerald/25 transition-colors">
@@ -217,10 +217,10 @@ import { LEARNING_MODALITIES, SISTER_REFERENCES } from '../data/ecosystem';
             Lux Control Plane v0.3.0 &nearr;
           </a>
           <a href="https://cleanroom.openie.dev/how/#n64-basis-infographic" class="px-2.5 py-1 rounded border border-brand-amber/50 bg-brand-amber/15 text-brand-amber font-semibold no-underline hover:bg-brand-amber/25 transition-colors">
-            UCB v1.0.0 Hourglass &nearr;
+            UCB v1.2.0 + LSP &nearr;
           </a>
           <a href="https://github.com/openIE-dev/universal-coding-basis" class="px-2.5 py-1 rounded border border-brand-cyan/45 bg-brand-cyan/15 text-brand-cyan font-semibold no-underline hover:bg-brand-cyan/25 transition-colors">
-            UCB v1.0.0 (@ ca77ed8) &nearr;
+            UCB v1.2.0 (@ 478b769) &nearr;
           </a>
           <a href="https://cleanroom.openie.dev/how/#universal-ingest-infographic" class="px-2.5 py-1 rounded border border-brand-emerald/45 bg-brand-emerald/15 text-brand-emerald font-semibold no-underline hover:bg-brand-emerald/25 transition-colors">
             Universal Ingest Infographic &nearr;
